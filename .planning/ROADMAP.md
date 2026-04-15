@@ -103,9 +103,9 @@
 
 | Phase | Name | Status |
 |-------|------|--------|
-| Phase 1 | 基础设施 | Pending |
-| Phase 2 | 核心 CRUD | Pending |
-| Phase 3 | 前端页面 | Pending |
+| Phase 1 | 基础设施 | ✅ Completed |
+| Phase 2 | 核心 CRUD | ✅ Completed |
+| Phase 3 | 前端页面 | ✅ Completed |
 | Phase 4 | 增强功能 | Pending |
 
 ---
